@@ -1,1 +1,1 @@
-Sitemap: https://lunalab.org/sitemap.xml
+Sitemap: https://josephmluna.github.io/LabWebsite/sitemap.xml
